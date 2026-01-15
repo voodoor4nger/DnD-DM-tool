@@ -2902,8 +2902,8 @@ Examples:
         function closePCDetail() { if (selectedPC !== null) { partyMembers[selectedPC].currentHP = parseInt(document.getElementById('pcCurrentHP').value); partyMembers[selectedPC].notes = document.getElementById('pcNotes').value; updatePartyList(); saveAllData(); } document.getElementById('pcDetail').style.display = 'none'; selectedPC = null; }
 
         // Multi-page character sheet upload
-        let collectedCharData = {};
-        
+        var collectedCharData = {};
+
         async function handleSheetUpload() {
             console.log('handleSheetUpload called');
             const files = document.getElementById('sheetUpload').files;
@@ -3013,7 +3013,7 @@ Examples:
                                 'Authorization': 'Bearer ' + groqKey
                             },
                             body: JSON.stringify({
-                                model: 'llama-3.2-90b-vision-preview',
+                                model: 'meta-llama/llama-4-scout-17b-16e-instruct',
                                 messages: [{
                                     role: 'user',
                                     content: [
