@@ -114,27 +114,28 @@ Powered by **Groq API** (free tier available):
 
 ## 🚀 Getting Started
 
-### Option 1: Just Open It
-1. Download `main.html`
-2. Double-click to open in your browser
-3. Start DMing!
+### **IMPORTANT: This tool now requires a local web server to run**
 
-### Option 2: Host Locally
+Due to the new data architecture using external JSON files, you must run the tool through a local web server instead of opening the HTML file directly.
+
+### Easiest Method: Double-click the Server Script
+1. Double-click `start_server.command` (Mac)
+2. A terminal window will open with the server running
+3. Open your browser to: **http://localhost:8000/main.html**
+4. Start DMing!
+5. Press Ctrl+C in the terminal to stop the server when done
+
+### Alternative: Manual Server Setup
 ```bash
-# Clone the repository
-git clone https://github.com/YOUR-USERNAME/dnd-dm-tool.git
+# Using Python (works on Mac/Linux/Windows)
+cd "/Users/r2415084/Documents/DnD Tool"
+python3 -m http.server 8000
 
-# Open the file
-open main.html
+# Then open http://localhost:8000/main.html in your browser
 ```
 
-### Option 3: Use a Local Server (for AI features)
-```bash
-# Using Python
-python -m http.server 8000
-
-# Then open http://localhost:8000/main.html
-```
+### Why a Server is Needed
+The tool now loads game data (spells, conditions, features, weapons) from external JSON files for better organization and maintainability. Browsers block loading local JSON files when opening HTML files directly (file:// protocol) for security reasons. Running a local web server bypasses this restriction.
 
 ---
 
@@ -166,12 +167,20 @@ To import D&D Beyond character sheets:
 
 ```
 dnd-dm-tool/
-├── main.html      # The entire application (single file!)
-├── README.md      # This file
-└── .gitignore     # Git ignore rules
+├── main.html              # Main application file
+├── start_server.command   # Easy server launcher (Mac)
+├── recover_key.html       # Groq API key recovery tool
+├── data/                  # Game data (loaded dynamically)
+│   ├── spells.json       # 110+ D&D 5E spells
+│   ├── conditions.json   # 15 conditions
+│   ├── features.json     # Class features & feats
+│   ├── actions.json      # Weapons & combat actions
+│   └── tools.json        # 44 tools & equipment (artisan's tools, kits, etc.)
+├── README.md             # This file
+└── .gitignore            # Git ignore rules
 ```
 
-Yes, it's all in one HTML file! No build process, no dependencies, no npm install. Just pure HTML, CSS, and JavaScript.
+No build process, no npm install required. Just pure HTML, CSS, JavaScript, and JSON data files.
 
 ---
 

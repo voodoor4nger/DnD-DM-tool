@@ -1,0 +1,1058 @@
+{
+  "longsword": {
+    "name": "Longsword",
+    "type": "Melee Weapon",
+    "desc": "Versatile martial weapon. 1d8 slashing (1d10 two-handed).",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "1d8 slashing damage (one-handed)",
+      "1d10 slashing damage (two-handed)",
+      "Versatile property allows choice each attack"
+    ]
+  },
+  "greatsword": {
+    "name": "Greatsword",
+    "type": "Melee Weapon",
+    "desc": "Two-handed martial weapon. 2d6 slashing damage.",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "2d6 slashing damage",
+      "Heavy, Two-handed",
+      "Great Weapon Master works with this weapon"
+    ]
+  },
+  "rapier": {
+    "name": "Rapier",
+    "type": "Melee Weapon",
+    "desc": "Finesse martial weapon. 1d8 piercing damage.",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "1d8 piercing damage",
+      "Finesse (use DEX or STR)",
+      "Best single-handed finesse weapon"
+    ]
+  },
+  "dagger": {
+    "name": "Dagger",
+    "type": "Melee/Ranged Weapon",
+    "desc": "Finesse, light, thrown weapon. 1d4 piercing damage.",
+    "details": [
+      "Simple weapon",
+      "1d4 piercing damage",
+      "Finesse, Light, Thrown (20/60)",
+      "Good for two-weapon fighting"
+    ]
+  },
+  "shortbow": {
+    "name": "Shortbow",
+    "type": "Ranged Weapon",
+    "desc": "Simple ranged weapon. 1d6 piercing damage, 80/320 range.",
+    "details": [
+      "Simple weapon",
+      "1d6 piercing damage",
+      "Ammunition, Two-handed",
+      "Range: 80/320 ft"
+    ]
+  },
+  "longbow": {
+    "name": "Longbow",
+    "type": "Ranged Weapon",
+    "desc": "Martial ranged weapon. 1d8 piercing damage, 150/600 range.",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "1d8 piercing damage",
+      "Ammunition, Heavy, Two-handed",
+      "Range: 150/600 ft"
+    ]
+  },
+  "crossbow": {
+    "name": "Crossbow",
+    "type": "Ranged Weapon",
+    "desc": "Ranged weapon with loading property.",
+    "details": [
+      "Light: 1d8, range 80/320",
+      "Heavy: 1d10, range 100/400",
+      "Ammunition, Loading, Two-handed",
+      "Crossbow Expert removes loading penalty"
+    ]
+  },
+  "greataxe": {
+    "name": "Greataxe",
+    "type": "Melee Weapon",
+    "desc": "Two-handed martial weapon. 1d12 slashing damage.",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "1d12 slashing damage",
+      "Heavy, Two-handed",
+      "Great Weapon Master works with this weapon",
+      "Barbarian Brutal Critical synergy"
+    ]
+  },
+  "warhammer": {
+    "name": "Warhammer",
+    "type": "Melee Weapon",
+    "desc": "Versatile martial weapon. 1d8 bludgeoning (1d10 two-handed).",
+    "details": [
+      "Martial weapon, requires proficiency",
+      "1d8 bludgeoning damage (one-handed)",
+      "1d10 bludgeoning damage (two-handed)",
+      "Versatile property"
+    ]
+  },
+  "handaxe": {
+    "name": "Handaxe",
+    "type": "Melee/Ranged Weapon",
+    "desc": "Light, thrown weapon. 1d6 slashing damage.",
+    "details": [
+      "Simple weapon",
+      "1d6 slashing damage",
+      "Light, Thrown (20/60)",
+      "Good for two-weapon fighting"
+    ]
+  },
+  "club": {
+    "name": "Club",
+    "type": "Simple Melee Weapon",
+    "desc": "1d4 bludgeoning damage. Light weapon.",
+    "details": [
+      "Simple weapon",
+      "1d4 bludgeoning damage",
+      "Light property",
+      "Common improvised weapon"
+    ]
+  },
+  "mace": {
+    "name": "Mace",
+    "type": "Simple Melee Weapon",
+    "desc": "1d6 bludgeoning damage.",
+    "details": [
+      "Simple weapon",
+      "1d6 bludgeoning damage",
+      "Common cleric weapon"
+    ]
+  },
+  "quarterstaff": {
+    "name": "Quarterstaff",
+    "type": "Simple Melee Weapon",
+    "desc": "1d6 bludgeoning (1d8 two-handed). Versatile.",
+    "details": [
+      "Simple weapon",
+      "1d6 bludgeoning (one-handed)",
+      "1d8 bludgeoning (two-handed)",
+      "Versatile property",
+      "Monk weapon"
+    ]
+  },
+  "spear": {
+    "name": "Spear",
+    "type": "Simple Melee/Ranged Weapon",
+    "desc": "1d6 piercing (1d8 two-handed). Thrown, versatile.",
+    "details": [
+      "Simple weapon",
+      "1d6 piercing (one-handed)",
+      "1d8 piercing (two-handed)",
+      "Thrown (20/60)",
+      "Versatile property"
+    ]
+  },
+  "javelin": {
+    "name": "Javelin",
+    "type": "Simple Ranged Weapon",
+    "desc": "1d6 piercing damage. Thrown weapon.",
+    "details": [
+      "Simple weapon",
+      "1d6 piercing damage",
+      "Thrown (30/120)",
+      "Can be used in melee"
+    ]
+  },
+  "light hammer": {
+    "name": "Light Hammer",
+    "type": "Simple Melee/Ranged Weapon",
+    "desc": "1d4 bludgeoning. Light, thrown.",
+    "details": [
+      "Simple weapon",
+      "1d4 bludgeoning damage",
+      "Light, Thrown (20/60)",
+      "Good for two-weapon fighting"
+    ]
+  },
+  "sickle": {
+    "name": "Sickle",
+    "type": "Simple Melee Weapon",
+    "desc": "1d4 slashing damage. Light weapon.",
+    "details": [
+      "Simple weapon",
+      "1d4 slashing damage",
+      "Light property"
+    ]
+  },
+  "greatclub": {
+    "name": "Greatclub",
+    "type": "Simple Melee Weapon",
+    "desc": "1d8 bludgeoning damage. Two-handed.",
+    "details": [
+      "Simple weapon",
+      "1d8 bludgeoning damage",
+      "Two-handed property"
+    ]
+  },
+  "battleaxe": {
+    "name": "Battleaxe",
+    "type": "Martial Melee Weapon",
+    "desc": "1d8 slashing (1d10 two-handed). Versatile.",
+    "details": [
+      "Martial weapon",
+      "1d8 slashing (one-handed)",
+      "1d10 slashing (two-handed)",
+      "Versatile property"
+    ]
+  },
+  "flail": {
+    "name": "Flail",
+    "type": "Martial Melee Weapon",
+    "desc": "1d8 bludgeoning damage.",
+    "details": [
+      "Martial weapon",
+      "1d8 bludgeoning damage"
+    ]
+  },
+  "glaive": {
+    "name": "Glaive",
+    "type": "Martial Melee Weapon",
+    "desc": "1d10 slashing damage. Heavy, reach, two-handed.",
+    "details": [
+      "Martial weapon",
+      "1d10 slashing damage",
+      "Heavy, Reach (10ft), Two-handed",
+      "Polearm Master compatible"
+    ]
+  },
+  "halberd": {
+    "name": "Halberd",
+    "type": "Martial Melee Weapon",
+    "desc": "1d10 slashing damage. Heavy, reach, two-handed.",
+    "details": [
+      "Martial weapon",
+      "1d10 slashing damage",
+      "Heavy, Reach (10ft), Two-handed",
+      "Polearm Master compatible"
+    ]
+  },
+  "lance": {
+    "name": "Lance",
+    "type": "Martial Melee Weapon",
+    "desc": "1d12 piercing damage. Reach, special.",
+    "details": [
+      "Martial weapon",
+      "1d12 piercing damage",
+      "Reach (10ft)",
+      "Disadvantage when target within 5ft",
+      "Requires two hands when not mounted"
+    ]
+  },
+  "maul": {
+    "name": "Maul",
+    "type": "Martial Melee Weapon",
+    "desc": "2d6 bludgeoning damage. Heavy, two-handed.",
+    "details": [
+      "Martial weapon",
+      "2d6 bludgeoning damage",
+      "Heavy, Two-handed",
+      "Great Weapon Master compatible"
+    ]
+  },
+  "morningstar": {
+    "name": "Morningstar",
+    "type": "Martial Melee Weapon",
+    "desc": "1d8 piercing damage.",
+    "details": [
+      "Martial weapon",
+      "1d8 piercing damage"
+    ]
+  },
+  "pike": {
+    "name": "Pike",
+    "type": "Martial Melee Weapon",
+    "desc": "1d10 piercing damage. Heavy, reach, two-handed.",
+    "details": [
+      "Martial weapon",
+      "1d10 piercing damage",
+      "Heavy, Reach (10ft), Two-handed",
+      "Polearm Master compatible"
+    ]
+  },
+  "scimitar": {
+    "name": "Scimitar",
+    "type": "Martial Melee Weapon",
+    "desc": "1d6 slashing damage. Finesse, light.",
+    "details": [
+      "Martial weapon",
+      "1d6 slashing damage",
+      "Finesse, Light",
+      "Good for two-weapon fighting"
+    ]
+  },
+  "shortsword": {
+    "name": "Shortsword",
+    "type": "Martial Melee Weapon",
+    "desc": "1d6 piercing damage. Finesse, light.",
+    "details": [
+      "Martial weapon",
+      "1d6 piercing damage",
+      "Finesse, Light",
+      "Popular rogue weapon"
+    ]
+  },
+  "trident": {
+    "name": "Trident",
+    "type": "Martial Melee/Ranged Weapon",
+    "desc": "1d6 piercing (1d8 two-handed). Thrown, versatile.",
+    "details": [
+      "Martial weapon",
+      "1d6 piercing (one-handed)",
+      "1d8 piercing (two-handed)",
+      "Thrown (20/60)",
+      "Versatile property"
+    ]
+  },
+  "war pick": {
+    "name": "War Pick",
+    "type": "Martial Melee Weapon",
+    "desc": "1d8 piercing damage.",
+    "details": [
+      "Martial weapon",
+      "1d8 piercing damage"
+    ]
+  },
+  "whip": {
+    "name": "Whip",
+    "type": "Martial Melee Weapon",
+    "desc": "1d4 slashing damage. Finesse, reach.",
+    "details": [
+      "Martial weapon",
+      "1d4 slashing damage",
+      "Finesse, Reach (10ft)",
+      "Unique reach finesse weapon"
+    ]
+  },
+  "hand crossbow": {
+    "name": "Hand Crossbow",
+    "type": "Martial Ranged Weapon",
+    "desc": "1d6 piercing. Ammunition, light, loading.",
+    "details": [
+      "Martial weapon",
+      "1d6 piercing damage",
+      "Ammunition, Light, Loading",
+      "Range: 30/120 ft",
+      "Crossbow Expert synergy"
+    ]
+  },
+  "light crossbow": {
+    "name": "Light Crossbow",
+    "type": "Simple Ranged Weapon",
+    "desc": "1d8 piercing. Ammunition, loading, two-handed.",
+    "details": [
+      "Simple weapon",
+      "1d8 piercing damage",
+      "Ammunition, Loading, Two-handed",
+      "Range: 80/320 ft"
+    ]
+  },
+  "heavy crossbow": {
+    "name": "Heavy Crossbow",
+    "type": "Martial Ranged Weapon",
+    "desc": "1d10 piercing. Ammunition, heavy, loading, two-handed.",
+    "details": [
+      "Martial weapon",
+      "1d10 piercing damage",
+      "Ammunition, Heavy, Loading, Two-handed",
+      "Range: 100/400 ft"
+    ]
+  },
+  "dart": {
+    "name": "Dart",
+    "type": "Simple Ranged Weapon",
+    "desc": "1d4 piercing. Finesse, thrown.",
+    "details": [
+      "Simple weapon",
+      "1d4 piercing damage",
+      "Finesse, Thrown (20/60)",
+      "Can use DEX for thrown attacks"
+    ]
+  },
+  "sling": {
+    "name": "Sling",
+    "type": "Simple Ranged Weapon",
+    "desc": "1d4 bludgeoning. Ammunition.",
+    "details": [
+      "Simple weapon",
+      "1d4 bludgeoning damage",
+      "Ammunition",
+      "Range: 30/120 ft"
+    ]
+  },
+  "blowgun": {
+    "name": "Blowgun",
+    "type": "Martial Ranged Weapon",
+    "desc": "1 piercing. Ammunition, loading.",
+    "details": [
+      "Martial weapon",
+      "1 piercing damage",
+      "Ammunition, Loading",
+      "Range: 25/100 ft",
+      "Used for poison delivery"
+    ]
+  },
+  "net": {
+    "name": "Net",
+    "type": "Martial Ranged Weapon",
+    "desc": "Restrains target. Special, thrown.",
+    "details": [
+      "Martial weapon",
+      "No damage",
+      "Thrown (5/15)",
+      "Restrains Large or smaller creature",
+      "DC 10 STR check or slashing damage to escape",
+      "Disadvantage on attack if not proficient"
+    ]
+  },
+  "unarmed strike": {
+    "name": "Unarmed Strike",
+    "type": "Melee Weapon",
+    "desc": "1 + STR modifier bludgeoning damage.",
+    "details": [
+      "No proficiency needed",
+      "1 + STR modifier bludgeoning",
+      "Monks use Martial Arts die",
+      "Tavern Brawler increases to 1d4"
+    ]
+  },
+  "double-bladed scimitar": {
+    "name": "Double-Bladed Scimitar",
+    "type": "Martial Melee Weapon",
+    "desc": "2d4 slashing. Two-handed, special.",
+    "details": [
+      "Martial weapon (Eberron)",
+      "2d4 slashing damage",
+      "Two-handed",
+      "Bonus action attack for 1d4 (no ability modifier)"
+    ]
+  },
+  "boomerang": {
+    "name": "Boomerang",
+    "type": "Simple Ranged Weapon",
+    "desc": "1d4 bludgeoning. Thrown, returns.",
+    "details": [
+      "Simple weapon",
+      "1d4 bludgeoning damage",
+      "Thrown (60/120)",
+      "Returns to hand if miss"
+    ]
+  },
+  "ballista": {
+    "name": "Ballista",
+    "type": "Siege Weapon",
+    "desc": "3d10 piercing. Huge object, crew operated.",
+    "details": [
+      "Siege weapon",
+      "3d10 piercing damage",
+      "Range: 120/480 ft",
+      "Requires crew to operate",
+      "Deals double damage to objects"
+    ]
+  },
+  "cannon": {
+    "name": "Cannon",
+    "type": "Siege Weapon",
+    "desc": "8d10 bludgeoning. Huge object, crew operated.",
+    "details": [
+      "Siege weapon",
+      "8d10 bludgeoning damage",
+      "Range: 600/2400 ft",
+      "20 ft radius",
+      "Requires crew and ammunition"
+    ]
+  },
+  "pistol": {
+    "name": "Pistol",
+    "type": "Martial Ranged Weapon (Firearm)",
+    "desc": "1d10 piercing. Ammunition, loading.",
+    "details": [
+      "Firearm (requires proficiency)",
+      "1d10 piercing damage",
+      "Ammunition, Loading",
+      "Range: 30/90 ft",
+      "Gunner feat removes loading"
+    ]
+  },
+  "musket": {
+    "name": "Musket",
+    "type": "Martial Ranged Weapon (Firearm)",
+    "desc": "1d12 piercing. Ammunition, loading, two-handed.",
+    "details": [
+      "Firearm (requires proficiency)",
+      "1d12 piercing damage",
+      "Ammunition, Loading, Two-handed",
+      "Range: 40/120 ft"
+    ]
+  },
+  "rifle": {
+    "name": "Rifle",
+    "type": "Martial Ranged Weapon (Firearm)",
+    "desc": "2d10 piercing. Ammunition, reload, two-handed.",
+    "details": [
+      "Firearm (requires proficiency)",
+      "2d10 piercing damage",
+      "Ammunition, Reload (6 shots), Two-handed",
+      "Range: 80/240 ft"
+    ]
+  },
+  "silvered weapon": {
+    "name": "Silvered Weapon",
+    "type": "Special Material",
+    "desc": "Weapon coated in silver. Overcomes resistance.",
+    "details": [
+      "Any weapon can be silvered",
+      "Same damage as base weapon",
+      "Overcomes resistance to nonmagical attacks",
+      "Cost: +100gp"
+    ]
+  },
+  "adamantine weapon": {
+    "name": "Adamantine Weapon",
+    "type": "Special Material",
+    "desc": "Ultra-hard metal weapon. Auto-crit objects.",
+    "details": [
+      "Any weapon can be made from adamantine",
+      "Same damage as base weapon",
+      "Automatically critical hit against objects",
+      "Very expensive"
+    ]
+  },
+  "attack": {
+    "name": "Attack",
+    "type": "Action",
+    "desc": "Make one melee or ranmed attack. If you have the Extra Attack feature, you can make additional attacks as part of this action.",
+    "details": [
+      "Melee: Use STR modifier (or DEX with finesse weapons)",
+      "Ranged: Use DEX modifier",
+      "Attack roll: d20 + ability modifier + proficiency (if proficient)",
+      "Damage roll: weapon damage die + ability modifier",
+      "Critical hit on natural 20: roll damage dice twice"
+    ]
+  },
+  "castSpell": {
+    "name": "Cast a Spell",
+    "type": "Action",
+    "desc": "Cast any spell with a casting time of 1 action.",
+    "details": [
+      "Must have the spell prepared or known",
+      "Must expend a spell slot (unless cantrip)",
+      "If you cast a bonus action spell, you can only cast cantrips with your action",
+      "Concentration spells require maintaining focus"
+    ]
+  },
+  "dash": {
+    "name": "Dash",
+    "type": "Action",
+    "desc": "Gain extra movement equal to your speed for the current turn.",
+    "details": [
+      "Effectively doubles your movement",
+      "Affected by any modifiers to your speed",
+      "Rogues can Dash as a bonus action (Cunning Action)",
+      "Monks can Dash as a bonus action (Step of the Wind)"
+    ]
+  },
+  "disengage": {
+    "name": "Disengage",
+    "type": "Action",
+    "desc": "Your movement does not provoke opportunity attacks for the rest of the turn.",
+    "details": [
+      "Does not cost any movement itself",
+      "Only prevents opportunity attacks, not other reactions",
+      "Rogues can Disengage as a bonus action (Cunning Action)",
+      "Monks can Disengage as a bonus action (Step of the Wind)"
+    ]
+  },
+  "dodge": {
+    "name": "Dodge",
+    "type": "Action",
+    "desc": "Focus entirely on avoiding attacks until the start of your next turn.",
+    "details": [
+      "Attack rolls against you have disadvantage",
+      "You make DEX saving throws with advantage",
+      "Benefits lost if incapacitated or speed drops to 0",
+      "Good defensive option when you cannot attack effectively"
+    ]
+  },
+  "help": {
+    "name": "Help",
+    "type": "Action",
+    "desc": "Lend aid to another creature in completing a task or attacking.",
+    "details": [
+      "For ability checks: ally gets advantage on next check for that task",
+      "For attacks: ally gets advantage on next attack against target within 5 ft of you",
+      "Must be able to see the target",
+      "Help is given before the start of your next turn"
+    ]
+  },
+  "hide": {
+    "name": "Hide",
+    "type": "Action",
+    "desc": "Make a Dexterity (Stealth) check to become hidden.",
+    "details": [
+      "Must be out of sight or heavily obscured",
+      "Stealth check vs passive Perception of observers",
+      "While hidden: attacks have advantage, enemies cannot target you directly",
+      "Revealed when you make noise, attack, cast a spell, or are found",
+      "Rogues can Hide as a bonus action (Cunning Action)"
+    ]
+  },
+  "ready": {
+    "name": "Ready",
+    "type": "Action",
+    "desc": "Prepare to act later in the round in response to a trigger.",
+    "details": [
+      "Describe the trigger and the action you will take",
+      "When trigger occurs, use reaction to perform the action",
+      "Can ready an action, movement, or a spell",
+      "Readied spells require concentration and use the slot even if not triggered",
+      "If trigger never occurs, action is wasted"
+    ]
+  },
+  "search": {
+    "name": "Search",
+    "type": "Action",
+    "desc": "Devote attention to finding something.",
+    "details": [
+      "Wisdom (Perception) check to find hidden creatures/objects",
+      "Intelligence (Investigation) check to find clues",
+      "DM sets the DC based on difficulty",
+      "May automatically find things with high passive Perception"
+    ]
+  },
+  "useObject": {
+    "name": "Use an Object",
+    "type": "Action",
+    "desc": "Interact with a second object or use an object that requires an action.",
+    "details": [
+      "First object interaction is free each turn",
+      "Examples: drink a potion, use a magic item, light a torch",
+      "Some magic items require an action to activate",
+      "Administering a potion to another creature takes an action"
+    ]
+  },
+  "grapple": {
+    "name": "Grapple",
+    "type": "Action (Attack)",
+    "desc": "Attempt to grab a creature and restrain its movement.",
+    "details": [
+      "Replaces one of your attacks (if you have Extra Attack)",
+      "Target must be no more than one size larger",
+      "Your Athletics check vs target Athletics or Acrobatics",
+      "On success: target is grappled (speed 0)",
+      "You can drag/carry the target at half speed",
+      "Ends if you are incapacitated or target is moved out of reach"
+    ]
+  },
+  "shove": {
+    "name": "Shove",
+    "type": "Action (Attack)",
+    "desc": "Push a creature away or knock it prone.",
+    "details": [
+      "Replaces one of your attacks",
+      "Target must be no more than one size larger",
+      "Your Athletics check vs target Athletics or Acrobatics",
+      "On success: push 5 ft away OR knock prone",
+      "Cannot push into occupied space"
+    ]
+  },
+  "offhand": {
+    "name": "Offhand Attack",
+    "type": "Bonus Action",
+    "desc": "When you take the Attack action with a light melee weapon, you can attack with a different light weapon in your other hand.",
+    "details": [
+      "Both weapons must have the Light property",
+      "Do NOT add ability modifier to damage (unless negative)",
+      "Two-Weapon Fighting style allows adding modifier to damage",
+      "Dual Wielder feat removes the Light requirement"
+    ]
+  },
+  "bonusSpell": {
+    "name": "Bonus Action Spell",
+    "type": "Bonus Action",
+    "desc": "Cast a spell with a casting time of 1 bonus action.",
+    "details": [
+      "Examples: Healing Word, Misty Step, Spiritual Weapon",
+      "If you cast a bonus action spell, you can only cast cantrips with your action",
+      "This applies even if you have Action Surge"
+    ]
+  },
+  "classBonus": {
+    "name": "Class Bonus Actions",
+    "type": "Bonus Action",
+    "desc": "Many classes have features that use bonus actions.",
+    "details": [
+      "Rogue: Cunning Action (Dash, Disengage, or Hide)",
+      "Monk: Martial Arts attack, Step of the Wind, Patient Defense",
+      "Barbarian: Rage, certain Path features",
+      "Paladin: Divine Smite (on hit), certain spells",
+      "Ranger: certain spells and features",
+      "Cleric: Spiritual Weapon attacks",
+      "Warlock: Hex movement",
+      "Fighter: Second Wind"
+    ]
+  },
+  "opportunity": {
+    "name": "Opportunity Attack",
+    "type": "Reaction",
+    "desc": "Make a melee attack when a hostile creature you can see moves out of your reach.",
+    "details": [
+      "Uses your reaction (one per round)",
+      "Make one melee attack against the creature",
+      "Triggered by leaving reach, not by other movement",
+      "Disengage action prevents opportunity attacks",
+      "Does NOT trigger: teleportation, being pushed, involuntary movement",
+      "Polearm Master: trigger when enemy enters reach",
+      "Sentinel: reduce speed to 0 on hit"
+    ]
+  },
+  "readiedAction": {
+    "name": "Readied Action",
+    "type": "Reaction",
+    "desc": "When your trigger occurs, use your reaction to take your readied action.",
+    "details": [
+      "Must have used Ready action on your turn",
+      "Can choose not to act when trigger occurs",
+      "Readied spells still expend the slot",
+      "If readied movement, only move up to your speed"
+    ]
+  },
+  "reactionSpell": {
+    "name": "Reaction Spells",
+    "type": "Reaction",
+    "desc": "Some spells can be cast as reactions.",
+    "details": [
+      "Shield: +5 AC until start of next turn",
+      "Absorb Elements: resistance and extra damage",
+      "Counterspell: attempt to stop a spell being cast",
+      "Hellish Rebuke: damage creature that damaged you",
+      "Feather Fall: slow falling for creatures",
+      "Silvery Barbs: force reroll and grant advantage"
+    ]
+  },
+  "movement": {
+    "name": "Movement",
+    "type": "Movement",
+    "desc": "On your turn, you can move a distance up to your speed.",
+    "details": [
+      "Can break up movement around actions",
+      "Can move through allied creature spaces",
+      "Cannot willingly end turn in another creature space",
+      "Enemy spaces are difficult terrain",
+      "Can move through enemy space if 2+ sizes different"
+    ]
+  },
+  "difficultTerrain": {
+    "name": "Difficult Terrain",
+    "type": "Movement",
+    "desc": "Each foot of movement in difficult terrain costs 2 feet.",
+    "details": [
+      "Examples: rubble, undergrowth, stairs, snow, mud",
+      "Stacks with other movement costs",
+      "Some features ignore difficult terrain",
+      "Crawling through difficult terrain costs 3 ft per 1 ft"
+    ]
+  },
+  "jumping": {
+    "name": "Jumping",
+    "type": "Movement",
+    "desc": "Long jump and high jump rules.",
+    "details": [
+      "Long Jump (running): feet equal to STR score",
+      "Long Jump (standing): half that distance",
+      "High Jump (running): 3 + STR modifier feet",
+      "High Jump (standing): half that distance",
+      "Each foot jumped costs 1 foot of movement",
+      "May require Athletics check for obstacles"
+    ]
+  },
+  "climbing": {
+    "name": "Climbing & Swimming",
+    "type": "Movement",
+    "desc": "Each foot of climbing or swimming costs 2 feet of movement.",
+    "details": [
+      "Unless you have a climb/swim speed",
+      "Slippery surfaces may require Athletics check",
+      "DM may require checks in rough conditions",
+      "Falling: 1d6 damage per 10 ft, max 20d6"
+    ]
+  },
+  "crawling": {
+    "name": "Crawling",
+    "type": "Movement",
+    "desc": "Each foot of crawling costs 2 feet of movement.",
+    "details": [
+      "Must crawl when prone",
+      "In difficult terrain, costs 3 ft per 1 ft",
+      "Can drop prone for free",
+      "Good for staying below half cover"
+    ]
+  },
+  "standUp": {
+    "name": "Stand Up",
+    "type": "Movement",
+    "desc": "Standing up from prone costs movement equal to half your speed.",
+    "details": [
+      "Cannot stand if speed is 0",
+      "Does not provoke opportunity attacks",
+      "Can drop prone again for free if needed"
+    ]
+  },
+  "freeInteract": {
+    "name": "Free Object Interaction",
+    "type": "Free",
+    "desc": "You can interact with one object for free during your turn.",
+    "details": [
+      "Examples: draw/sheathe a weapon, open a door, pick up an item",
+      "Second object interaction requires Use an Object action",
+      "Can combine with movement or action",
+      "DM discretion on what counts as one interaction"
+    ]
+  },
+  "mounting": {
+    "name": "Mounting & Dismounting",
+    "type": "Movement",
+    "desc": "Mounting or dismounting costs half your movement speed.",
+    "details": [
+      "Mount must be within 5 ft",
+      "Mount must be appropriate size (one size larger)",
+      "If mount moves involuntarily, DC 10 DEX save or fall off",
+      "Controlled mounts act on your turn",
+      "Independent mounts have their own turn"
+    ]
+  },
+  "ammunition": {
+    "name": "Ammunition",
+    "type": "Weapon Property",
+    "desc": "You need ammunition to make ranged attacks with this weapon.",
+    "details": [
+      "Drawing ammunition is part of the attack",
+      "Can recover half your expended ammunition after battle",
+      "Takes 1 minute to search the battlefield",
+      "Crossbow bolts, arrows, blowgun needles, sling bullets"
+    ]
+  },
+  "finesse": {
+    "name": "Finesse",
+    "type": "Weapon Property",
+    "desc": "You can use DEX instead of STR for attack and damage rolls.",
+    "details": [
+      "Your choice of STR or DEX for each attack",
+      "Must use same modifier for both attack and damage",
+      "Good for DEX-based characters",
+      "Examples: dagger, rapier, scimitar, shortsword, whip"
+    ]
+  },
+  "heavy": {
+    "name": "Heavy",
+    "type": "Weapon Property",
+    "desc": "Small creatures have disadvantage on attack rolls with this weapon.",
+    "details": [
+      "Too large for Small creatures to use effectively",
+      "Affects Halflings, Gnomes, Goblins, etc.",
+      "Examples: glaive, greataxe, greatsword, halberd, maul",
+      "Great Weapon Master feat works with heavy weapons"
+    ]
+  },
+  "light": {
+    "name": "Light",
+    "type": "Weapon Property",
+    "desc": "A light weapon is small and easy to handle, ideal for two-weapon fighting.",
+    "details": [
+      "Required for two-weapon fighting (unless Dual Wielder feat)",
+      "Examples: club, dagger, handaxe, light hammer, scimitar, shortsword, sickle"
+    ]
+  },
+  "loading": {
+    "name": "Loading",
+    "type": "Weapon Property",
+    "desc": "You can only fire once per action, bonus action, or reaction, regardless of attacks.",
+    "details": [
+      "Even with Extra Attack, only one attack with this weapon",
+      "Crossbow Expert feat ignores this property",
+      "Applies to: hand crossbow, heavy crossbow, light crossbow, blowgun"
+    ]
+  },
+  "range": {
+    "name": "Range",
+    "type": "Weapon Property",
+    "desc": "Shows normal and long range in parentheses.",
+    "details": [
+      "First number: normal range (no penalty)",
+      "Second number: long range (disadvantage)",
+      "Cannot attack beyond long range",
+      "Ranged attacks have disadvantage if enemy within 5 ft",
+      "Crossbow Expert removes the 5 ft disadvantage"
+    ]
+  },
+  "reach": {
+    "name": "Reach",
+    "type": "Weapon Property",
+    "desc": "Adds 5 feet to your reach when attacking and for opportunity attacks.",
+    "details": [
+      "Normal reach is 5 ft",
+      "With reach: attack up to 10 ft away",
+      "Opportunity attacks at 10 ft reach",
+      "Examples: glaive, halberd, lance, pike, whip",
+      "Polearm Master: opportunity attack when entering reach"
+    ]
+  },
+  "thrown": {
+    "name": "Thrown",
+    "type": "Weapon Property",
+    "desc": "Can be thrown for a ranged attack.",
+    "details": [
+      "Use same ability modifier as melee",
+      "Range shown in parentheses",
+      "Drawing a thrown weapon is part of the attack",
+      "Examples: dagger, handaxe, javelin, light hammer, spear, trident"
+    ]
+  },
+  "twoHanded": {
+    "name": "Two-Handed",
+    "type": "Weapon Property",
+    "desc": "Requires two hands to use.",
+    "details": [
+      "Cannot use shield while wielding",
+      "Cannot grapple while wielding",
+      "Can release one hand temporarily (e.g., to open door)",
+      "Examples: greataxe, greatsword, longbow, heavy crossbow"
+    ]
+  },
+  "versatile": {
+    "name": "Versatile",
+    "type": "Weapon Property",
+    "desc": "Can be used with one or two hands, with different damage.",
+    "details": [
+      "Damage in parentheses is for two-handed use",
+      "Example: longsword 1d8 (1d10)",
+      "Can switch grip freely during combat",
+      "Examples: battleaxe, longsword, quarterstaff, trident, warhammer"
+    ]
+  },
+  "halfCover": {
+    "name": "Half Cover",
+    "type": "Cover",
+    "desc": "Target has +2 bonus to AC and Dexterity saving throws.",
+    "details": [
+      "Obstacle blocks at least half the target",
+      "Examples: low wall, furniture, another creature",
+      "Another creature provides half cover",
+      "You can choose to ignore cover on allies"
+    ]
+  },
+  "threeQuarterCover": {
+    "name": "Three-Quarters Cover",
+    "type": "Cover",
+    "desc": "Target has +5 bonus to AC and Dexterity saving throws.",
+    "details": [
+      "Obstacle blocks about three-quarters of target",
+      "Examples: portcullis, arrow slit, thick tree trunk",
+      "Very effective protection"
+    ]
+  },
+  "fullCover": {
+    "name": "Full Cover",
+    "type": "Cover",
+    "desc": "Target cannot be targeted directly by attacks or spells.",
+    "details": [
+      "Completely concealed by obstacle",
+      "Some spells can still affect (e.g., Fireball explosion)",
+      "Examples: behind a wall, completely around a corner"
+    ]
+  },
+  "lightlyObscured": {
+    "name": "Lightly Obscured",
+    "type": "Obscurement",
+    "desc": "Creatures have disadvantage on Perception checks that rely on sight.",
+    "details": [
+      "Examples: dim light, patchy fog, moderate foliage",
+      "Can still see creatures in the area",
+      "Does not grant advantage to Hide"
+    ]
+  },
+  "heavilyObscured": {
+    "name": "Heavily Obscured",
+    "type": "Obscurement",
+    "desc": "Vision is completely blocked; effectively blinded.",
+    "details": [
+      "Examples: darkness, opaque fog, dense foliage",
+      "Cannot see into or through the area",
+      "Attacks have disadvantage (blinded)",
+      "Attacks against you have advantage"
+    ]
+  },
+  "twoWeapon": {
+    "name": "Two-Weapon Fighting",
+    "type": "Combat Style",
+    "desc": "Fight with a weapon in each hand.",
+    "details": [
+      "Take Attack action with light weapon in one hand",
+      "Bonus action: attack with light weapon in other hand",
+      "Do NOT add ability modifier to bonus attack damage",
+      "Two-Weapon Fighting style: add modifier to damage",
+      "Dual Wielder feat: non-light weapons, +1 AC"
+    ]
+  },
+  "grappleRules": {
+    "name": "Grappling Rules",
+    "type": "Special Attack",
+    "desc": "Full rules for grappling in combat.",
+    "details": [
+      "Replaces one attack, need free hand",
+      "Target one size larger or smaller",
+      "Your Athletics vs their Athletics or Acrobatics (their choice)",
+      "On success: target grappled (speed 0)",
+      "Moving: drag at half speed",
+      "Escape: target action, Athletics or Acrobatics vs your Athletics",
+      "Ends if: you incapacitated, target moved out of reach, shoved away"
+    ]
+  },
+  "shoveRules": {
+    "name": "Shoving Rules",
+    "type": "Special Attack",
+    "desc": "Full rules for shoving in combat.",
+    "details": [
+      "Replaces one attack",
+      "Target one size larger or smaller",
+      "Your Athletics vs their Athletics or Acrobatics",
+      "Choose: push 5 ft OR knock prone",
+      "Cannot push into occupied space",
+      "Shield Master: shove as bonus action after Attack"
+    ]
+  },
+  "improvised": {
+    "name": "Improvised Weapons",
+    "type": "Special Attack",
+    "desc": "Using objects not designed as weapons.",
+    "details": [
+      "Damage: 1d4 (DM may adjust for similar weapons)",
+      "No proficiency bonus unless similar to real weapon",
+      "If thrown: range 20/60",
+      "Examples: bottle, chair leg, frying pan"
+    ]
+  },
+  "unarmed": {
+    "name": "Unarmed Strike",
+    "type": "Special Attack",
+    "desc": "Punch, kick, headbutt, or other forceful blow.",
+    "details": [
+      "Damage: 1 + STR modifier bludgeoning",
+      "You are proficient with unarmed strikes",
+      "Monks: use Martial Arts die instead",
+      "Tavern Brawler feat: 1d4 damage, grapple as bonus action"
+    ]
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "sneak attack": {
+    "name": "Sneak Attack",
+    "class": "Rogue",
+    "desc": "Deal extra damage when you have advantage or an ally within 5ft of target.",
+    "details": "Once per turn, add extra dice to damage. Requires finesse or ranged weapon. Scales with level."
+  },
+  "cunning action": {
+    "name": "Cunning Action",
+    "class": "Rogue",
+    "desc": "Use Dash, Disengage, or Hide as a bonus action.",
+    "details": "Bonus action: Dash, Disengage, or Hide. Greatly increases mobility and survivability."
+  },
+  "evasion": {
+    "name": "Evasion",
+    "class": "Rogue/Monk",
+    "desc": "Take no damage on successful DEX saves, half on failed saves.",
+    "details": "When you make a DEX saving throw against an effect that deals half damage on success, you take no damage on success and half on failure."
+  },
+  "uncanny dodge": {
+    "name": "Uncanny Dodge",
+    "class": "Rogue",
+    "desc": "Use reaction to halve damage from one attack.",
+    "details": "When an attacker you can see hits you, use your reaction to halve the damage."
+  },
+  "action surge": {
+    "name": "Action Surge",
+    "class": "Fighter",
+    "desc": "Take an additional action on your turn.",
+    "details": "Once per rest (twice at 17th), take an extra action. Can attack twice with Extra Attack if used to Attack."
+  },
+  "second wind": {
+    "name": "Second Wind",
+    "class": "Fighter",
+    "desc": "Heal yourself as a bonus action.",
+    "details": "Bonus action to regain 1d10 + fighter level HP. Once per short rest."
+  },
+  "extra attack": {
+    "name": "Extra Attack",
+    "class": "Fighter/Barbarian/Paladin/Ranger/Monk",
+    "desc": "Attack twice (or more) when you take the Attack action.",
+    "details": "When you use Attack action, make 2 attacks instead of 1. Fighters get a 3rd at 11th and 4th at 20th."
+  },
+  "indomitable": {
+    "name": "Indomitable",
+    "class": "Fighter",
+    "desc": "Reroll a failed saving throw.",
+    "details": "Once per long rest (more at higher levels), reroll a failed saving throw. Must use new roll."
+  },
+  "rage": {
+    "name": "Rage",
+    "class": "Barbarian",
+    "desc": "Enter a battle fury for bonus damage and resistance.",
+    "details": "Bonus action, lasts 1 min. +2 damage with STR weapons, advantage on STR checks/saves, resistance to physical damage. Ends if you don't attack or take damage."
+  },
+  "reckless attack": {
+    "name": "Reckless Attack",
+    "class": "Barbarian",
+    "desc": "Gain advantage on attacks, but enemies have advantage against you.",
+    "details": "On your turn, gain advantage on all melee STR attacks. All attacks against you have advantage until your next turn."
+  },
+  "danger sense": {
+    "name": "Danger Sense",
+    "class": "Barbarian",
+    "desc": "Advantage on DEX saves against effects you can see.",
+    "details": "Advantage on DEX saving throws against traps, spells, and other effects you can see. Not available if blinded, deafened, or incapacitated."
+  },
+  "brutal critical": {
+    "name": "Brutal Critical",
+    "class": "Barbarian",
+    "desc": "Roll extra damage dice on critical hits.",
+    "details": "Roll 1 additional weapon damage die on critical hit (2 at 13th, 3 at 17th level)."
+  },
+  "divine smite": {
+    "name": "Divine Smite",
+    "class": "Paladin",
+    "desc": "Expend spell slot to deal extra radiant damage on hit.",
+    "details": "When you hit with melee weapon, expend spell slot: +2d8 radiant (+1d8 per slot level above 1st, max 5d8). +1d8 vs undead/fiends."
+  },
+  "lay on hands": {
+    "name": "Lay on Hands",
+    "class": "Paladin",
+    "desc": "Heal allies with your touch.",
+    "details": "Pool of HP equal to paladin level × 5. Touch to restore HP or cure disease/poison (5 HP worth). Replenishes on long rest."
+  },
+  "divine sense": {
+    "name": "Divine Sense",
+    "class": "Paladin",
+    "desc": "Detect celestials, fiends, and undead nearby.",
+    "details": "Action to know location of celestial/fiend/undead within 60ft (not behind total cover). Detect consecrated/desecrated objects. 1 + CHA mod uses per long rest."
+  },
+  "aura of protection": {
+    "name": "Aura of Protection",
+    "class": "Paladin",
+    "desc": "You and allies gain bonus to saves.",
+    "details": "You and allies within 10ft (30ft at 18th) add your CHA modifier to saving throws."
+  },
+  "channel divinity": {
+    "name": "Channel Divinity",
+    "class": "Cleric",
+    "desc": "Harness divine energy for various effects.",
+    "details": "Use divine power for effects like Turn Undead or domain features. Once per short rest (twice at 6th, thrice at 18th)."
+  },
+  "turn undead": {
+    "name": "Turn Undead",
+    "class": "Cleric",
+    "desc": "Frighten undead creatures.",
+    "details": "Channel Divinity: Undead within 30ft that can see/hear you make WIS save or are turned for 1 min. Turned creature must flee and can't willingly move closer."
+  },
+  "destroy undead": {
+    "name": "Destroy Undead",
+    "class": "Cleric",
+    "desc": "Instantly destroy low-CR undead when turned.",
+    "details": "When you Turn Undead, undead of CR 1/2 or lower are instantly destroyed (CR increases at higher levels)."
+  },
+  "divine intervention": {
+    "name": "Divine Intervention",
+    "class": "Cleric",
+    "desc": "Call upon your deity for aid.",
+    "details": "Action to implore deity's help. Roll d100: if roll ≤ cleric level, deity intervenes (DM determines effect). Success prevents use for 7 days. Auto-success at 20th level."
+  },
+  "arcane recovery": {
+    "name": "Arcane Recovery",
+    "class": "Wizard",
+    "desc": "Recover spell slots during short rest.",
+    "details": "Once per day during short rest, recover spell slots with combined level up to half wizard level (rounded up). No 6th level or higher slots."
+  },
+  "spell mastery": {
+    "name": "Spell Mastery",
+    "class": "Wizard",
+    "desc": "Cast certain spells at will.",
+    "details": "Choose 1st and 2nd level spell you know. Cast at lowest level without expending slots. Can change choices after long rest."
+  },
+  "metamagic": {
+    "name": "Metamagic",
+    "class": "Sorcerer",
+    "desc": "Modify spells with sorcery points.",
+    "details": "Spend sorcery points to alter spells: Quickened (bonus action), Twinned (2 targets), Subtle (no components), Empowered (reroll damage), etc."
+  },
+  "font of magic": {
+    "name": "Font of Magic",
+    "class": "Sorcerer",
+    "desc": "Convert sorcery points to spell slots and vice versa.",
+    "details": "Bonus action: create spell slot from points or convert slot to points. Sorcery points = sorcerer level, replenish on long rest."
+  },
+  "ki": {
+    "name": "Ki",
+    "class": "Monk",
+    "desc": "Spend ki points for various abilities.",
+    "details": "Ki points = monk level. Replenish on short rest. Spend for Flurry of Blows, Patient Defense, Step of the Wind, Stunning Strike, etc."
+  },
+  "flurry of blows": {
+    "name": "Flurry of Blows",
+    "class": "Monk",
+    "desc": "Make two unarmed strikes as bonus action.",
+    "details": "After Attack action, spend 1 ki point to make 2 unarmed strikes as bonus action."
+  },
+  "stunning strike": {
+    "name": "Stunning Strike",
+    "class": "Monk",
+    "desc": "Stun target when you hit with melee attack.",
+    "details": "When you hit with melee weapon attack, spend 1 ki point to force CON save or target is stunned until end of your next turn."
+  },
+  "patient defense": {
+    "name": "Patient Defense",
+    "class": "Monk",
+    "desc": "Dodge as a bonus action.",
+    "details": "Spend 1 ki point to take the Dodge action as a bonus action."
+  },
+  "step of the wind": {
+    "name": "Step of the Wind",
+    "class": "Monk",
+    "desc": "Disengage or Dash as bonus action, double jump distance.",
+    "details": "Spend 1 ki point to Disengage or Dash as bonus action. Your jump distance is doubled."
+  },
+  "favored enemy": {
+    "name": "Favored Enemy",
+    "class": "Ranger",
+    "desc": "Bonus to track and recall info about certain creature types.",
+    "details": "Advantage on Survival to track and INT checks to recall info about chosen creature types."
+  },
+  "natural explorer": {
+    "name": "Natural Explorer",
+    "class": "Ranger",
+    "desc": "Expertise in navigating and surviving in favored terrain.",
+    "details": "In favored terrain: difficult terrain doesn't slow travel, can't get lost except by magic, remain alert while traveling, move stealthily at normal pace, find twice as much food, track creatures precisely."
+  },
+  "hunter's mark": {
+    "name": "Hunter's Mark",
+    "class": "Ranger",
+    "desc": "Mark target for extra damage and tracking.",
+    "details": "1st level spell. Bonus action to mark creature. +1d6 damage when you hit, advantage on Perception/Survival to track. Lasts 1 hour (concentration). Move to new target as bonus action."
+  },
+  "colossus slayer": {
+    "name": "Colossus Slayer",
+    "class": "Ranger",
+    "desc": "Deal extra damage to wounded enemies.",
+    "details": "Once per turn, deal +1d8 damage to creature below its HP maximum."
+  },
+  "eldritch invocations": {
+    "name": "Eldritch Invocations",
+    "class": "Warlock",
+    "desc": "Gain magical abilities through your pact.",
+    "details": "Choose from Agonizing Blast (+CHA to Eldritch Blast), Devil's Sight, Mask of Many Faces, etc. Some require prerequisites."
+  },
+  "pact magic": {
+    "name": "Pact Magic",
+    "class": "Warlock",
+    "desc": "Unique spell slot system that refreshes on short rest.",
+    "details": "All spell slots are same level (1st-5th). Recover all slots on short rest. Fewer slots but more flexible than other casters."
+  },
+  "hexblade's curse": {
+    "name": "Hexblade's Curse",
+    "class": "Warlock",
+    "desc": "Curse target for bonus damage and healing.",
+    "details": "Bonus action to curse creature within 30ft. +prof bonus to damage, crit on 19-20, heal equal to warlock lvl + CHA when it dies. Lasts 1 min. Once per short rest."
+  },
+  "bardic inspiration": {
+    "name": "Bardic Inspiration",
+    "class": "Bard",
+    "desc": "Grant allies bonus to rolls.",
+    "details": "Bonus action to give ally inspiration die (d6-d12). Within 10 min, they can add die to ability check, attack, or save. CHA mod uses per long rest."
+  },
+  "jack of all trades": {
+    "name": "Jack of All Trades",
+    "class": "Bard",
+    "desc": "Add half proficiency to non-proficient checks.",
+    "details": "Add half proficiency bonus (rounded down) to any ability check not using proficiency."
+  },
+  "song of rest": {
+    "name": "Song of Rest",
+    "class": "Bard",
+    "desc": "Allies recover extra HP during short rest.",
+    "details": "When you or allies use Hit Dice during short rest, they each regain extra HP equal to d6 (increases with level)."
+  },
+  "countercharm": {
+    "name": "Countercharm",
+    "class": "Bard",
+    "desc": "Grant allies advantage against charm/frighten.",
+    "details": "Action to perform until end of next turn. You and allies within 30ft have advantage vs being frightened or charmed."
+  },
+  "wild shape": {
+    "name": "Wild Shape",
+    "class": "Druid",
+    "desc": "Transform into beasts.",
+    "details": "Action to assume beast shape (CR and restrictions based on level). HP, AC, stats become beast's. Lasts for hours = half druid level. Twice per short rest."
+  },
+  "natural recovery": {
+    "name": "Natural Recovery",
+    "class": "Druid",
+    "desc": "Recover spell slots during short rest.",
+    "details": "Once per day during short rest, recover spell slots with combined level up to half druid level (rounded up). No 6th level or higher slots."
+  },
+  "beast spells": {
+    "name": "Beast Spells",
+    "class": "Druid",
+    "desc": "Cast spells while in Wild Shape.",
+    "details": "Can cast druid spells in any Wild Shape form. Can use beast form for somatic components."
+  },
+  "shield proficiency": {
+    "name": "Shield Proficiency",
+    "class": "All",
+    "desc": "Can use shields effectively.",
+    "details": "Add shield's AC bonus to your AC. +2 for normal shields, +3 for tower shields."
+  },
+  "weapon proficiency": {
+    "name": "Weapon Proficiency",
+    "class": "All",
+    "desc": "Add proficiency bonus to attack rolls.",
+    "details": "Add proficiency bonus to attack rolls with proficient weapons. Doesn't affect damage."
+  },
+  "alert": {
+    "name": "Alert",
+    "class": "Feat",
+    "desc": "Always ready for danger. +5 to initiative, can't be surprised.",
+    "details": "+5 to initiative rolls. Can't be surprised while conscious. Hidden attackers don't gain advantage."
+  },
+  "athlete": {
+    "name": "Athlete",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Climb speed equals walking speed, standing costs 5ft.",
+    "details": "Climbing doesn't cost extra movement. Stand from prone using 5ft movement. Running jump only needs 5ft run-up."
+  },
+  "actor": {
+    "name": "Actor",
+    "class": "Feat",
+    "desc": "+1 CHA. Advantage on Deception and Performance for acting.",
+    "details": "Mimic speech of others or sounds you've heard. Others must succeed Insight check to determine falseness."
+  },
+  "charger": {
+    "name": "Charger",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. After Dash, make melee attack or shove as bonus action.",
+    "details": "Attack gains +5 damage. Shove pushes target 10ft instead of 5ft."
+  },
+  "crossbow expert": {
+    "name": "Crossbow Expert",
+    "class": "Feat",
+    "desc": "+1 DEX. Ignore loading, no disadvantage in melee, bonus attack with hand crossbow.",
+    "details": "Ignore loading property. No disadvantage on ranged attacks within 5ft of enemy. When you Attack with one-handed weapon, bonus action to attack with loaded hand crossbow."
+  },
+  "defensive duelist": {
+    "name": "Defensive Duelist",
+    "class": "Feat",
+    "desc": "+1 DEX. Add proficiency bonus to AC as reaction when wielding finesse weapon.",
+    "details": "Must be wielding finesse weapon. Use reaction when hit by melee attack to add proficiency bonus to AC for that attack."
+  },
+  "dual wielder": {
+    "name": "Dual Wielder",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. +1 AC when dual wielding, can use non-light weapons.",
+    "details": "Can use two-weapon fighting with non-light weapons. Can draw/stow two weapons at once. +1 AC while wielding separate weapon in each hand."
+  },
+  "durable": {
+    "name": "Durable",
+    "class": "Feat",
+    "desc": "+1 CON. Minimum healing from Hit Dice equals 2x CON modifier.",
+    "details": "When you roll Hit Die to regain HP, minimum HP regained equals 2 × CON modifier (minimum 2)."
+  },
+  "elemental adept": {
+    "name": "Elemental Adept",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Spells ignore resistance to chosen element, treat 1s as 2s.",
+    "details": "Choose acid, cold, fire, lightning, or thunder. Spells ignore resistance to that type. Treat any 1 on damage dice as 2."
+  },
+  "grappler": {
+    "name": "Grappler",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Advantage on attacks vs grappled creature, can pin them.",
+    "details": "Advantage on attack rolls against grappled creatures. Can use action to pin (both restrained until grapple ends)."
+  },
+  "great weapon master": {
+    "name": "Great Weapon Master",
+    "class": "Feat",
+    "desc": "+1 STR. Bonus attack on crit/kill. Take -5 to hit for +10 damage with heavy weapons.",
+    "details": "When you crit or reduce creature to 0 HP with melee weapon, make one weapon attack as bonus action. Before melee attack with heavy weapon: take -5 to hit for +10 damage."
+  },
+  "healer": {
+    "name": "Healer",
+    "class": "Feat",
+    "desc": "Stabilize with healer's kit grants 1 HP. Can heal 1d6+4+max HD once per short rest per creature.",
+    "details": "Stabilizing with healer's kit restores 1 HP. Can use kit to restore 1d6 + 4 + creature's max HD. Once per creature per short rest."
+  },
+  "heavily armored": {
+    "name": "Heavily Armored",
+    "class": "Feat",
+    "desc": "+1 STR. Gain heavy armor proficiency.",
+    "details": "Prerequisite: medium armor proficiency. Gain proficiency with heavy armor."
+  },
+  "heavy armor master": {
+    "name": "Heavy Armor Master",
+    "class": "Feat",
+    "desc": "+1 STR. Reduce non-magical bludgeoning, piercing, slashing damage by 3.",
+    "details": "While wearing heavy armor, reduce bludgeoning, piercing, and slashing damage from non-magical weapons by 3."
+  },
+  "inspiring leader": {
+    "name": "Inspiring Leader",
+    "class": "Feat",
+    "desc": "+1 WIS or CHA. Grant temp HP equal to level + CHA to 6 creatures after 10-min speech.",
+    "details": "Spend 10 minutes inspiring companions. Up to 6 creatures gain temp HP = your level + CHA modifier. Once per short rest."
+  },
+  "keen mind": {
+    "name": "Keen Mind",
+    "class": "Feat",
+    "desc": "+1 INT. Always know north and hours until sunrise/sunset. Recall anything from past month.",
+    "details": "Always know which way is north and hours to sunrise/sunset. Accurately recall anything seen/heard within past month."
+  },
+  "lightly armored": {
+    "name": "Lightly Armored",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Gain light armor proficiency.",
+    "details": "Gain proficiency with light armor."
+  },
+  "linguist": {
+    "name": "Linguist",
+    "class": "Feat",
+    "desc": "+1 INT. Learn 3 languages and can create written ciphers.",
+    "details": "Learn three languages. Can create written ciphers (DC = INT score + proficiency to decode)."
+  },
+  "lucky": {
+    "name": "Lucky",
+    "class": "Feat",
+    "desc": "3 luck points per long rest. Reroll attack/save/check or impose disadvantage on attacker.",
+    "details": "Have 3 luck points. Spend to roll d20 and choose which to use (attack/check/save). Or impose disadvantage on attacker. Regain all on long rest."
+  },
+  "mage slayer": {
+    "name": "Mage Slayer",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Reaction attack when enemy casts within 5ft. Advantage on saves vs adjacent spells.",
+    "details": "When creature within 5ft casts spell, use reaction to make melee weapon attack. Advantage on saves against spells cast by creatures within 5ft. Damage breaks concentration with disadvantage on save."
+  },
+  "magic initiate": {
+    "name": "Magic Initiate",
+    "class": "Feat",
+    "desc": "Learn 2 cantrips and 1 1st-level spell from a class list.",
+    "details": "Choose wizard, cleric, or bard. Learn 2 cantrips and 1 1st-level spell. Cast 1st-level spell once per long rest (no slot)."
+  },
+  "martial adept": {
+    "name": "Martial Adept",
+    "class": "Feat",
+    "desc": "Learn 2 Battle Master maneuvers. Gain 1 superiority die (d6).",
+    "details": "Learn two maneuvers from Battle Master. Gain one d6 superiority die (regain on short rest)."
+  },
+  "medium armor master": {
+    "name": "Medium Armor Master",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Medium armor doesn't impose disadvantage on Stealth. Max DEX bonus +3.",
+    "details": "Wearing medium armor doesn't impose disadvantage on Stealth. Max DEX bonus to AC increases to +3."
+  },
+  "mobile": {
+    "name": "Mobile",
+    "class": "Feat",
+    "desc": "Speed +10ft. Dash through difficult terrain. No opportunity attacks from creatures you attacked.",
+    "details": "+10ft speed. Dash action ignores difficult terrain. When you make melee attack against creature, no opportunity attack from that creature."
+  },
+  "moderately armored": {
+    "name": "Moderately Armored",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Gain medium armor and shield proficiency.",
+    "details": "Prerequisite: light armor proficiency. Gain proficiency with medium armor and shields."
+  },
+  "mounted combatant": {
+    "name": "Mounted Combatant",
+    "class": "Feat",
+    "desc": "+1 STR, DEX, or WIS. Advantage vs unmounted, redirect attacks to mount, mount evades damage.",
+    "details": "Advantage on melee attacks vs unmounted creatures smaller than mount. Force attack targeting mount to target you instead. Mount takes no damage on successful Dex save (half normally)."
+  },
+  "observant": {
+    "name": "Observant",
+    "class": "Feat",
+    "desc": "+1 INT or WIS. +5 to passive Perception and Investigation. Read lips.",
+    "details": "+5 to passive Perception and Investigation. Can read lips if you see mouth and understand language."
+  },
+  "polearm master": {
+    "name": "Polearm Master",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Bonus attack with polearm butt. Opportunity attacks when creatures enter reach.",
+    "details": "Bonus action to attack with opposite end of glaive/halberd/quarterstaff/spear (d4 damage). When creature enters your reach, use reaction for opportunity attack."
+  },
+  "resilient": {
+    "name": "Resilient",
+    "class": "Feat",
+    "desc": "+1 to chosen ability score. Gain saving throw proficiency for that ability.",
+    "details": "Choose one ability score. +1 to that score. Gain proficiency in saving throws using that ability."
+  },
+  "ritual caster": {
+    "name": "Ritual Caster",
+    "class": "Feat",
+    "desc": "Cast ritual spells from chosen class without preparing them.",
+    "details": "Choose wizard or cleric (INT/WIS 13+). Acquire ritual book with 2 1st-level ritual spells. Can add ritual spells found (cost 50gp per level, 2 hours)."
+  },
+  "savage attacker": {
+    "name": "Savage Attacker",
+    "class": "Feat",
+    "desc": "Once per turn, reroll melee weapon damage and use either result.",
+    "details": "Once per turn when you roll damage for melee weapon attack, reroll and use either total."
+  },
+  "sentinel": {
+    "name": "Sentinel",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Opportunity attacks stop movement. Attack when ally hit. Attack when Disengage.",
+    "details": "Opportunity attacks reduce speed to 0. When creature within 5ft attacks target other than you, use reaction to attack. Creatures provoke opportunity attacks even when they Disengage."
+  },
+  "sharpshooter": {
+    "name": "Sharpshooter",
+    "class": "Feat",
+    "desc": "+1 DEX. No long range disadvantage or cover penalty. Take -5 to hit for +10 damage.",
+    "details": "Ignore half and 3/4 cover bonuses. No disadvantage for long range. Before ranged weapon attack: take -5 to hit for +10 damage."
+  },
+  "shield master": {
+    "name": "Shield Master",
+    "class": "Feat",
+    "desc": "+1 STR. Bonus action shove. Add shield AC to Dex saves. No damage on successful save.",
+    "details": "If you take Attack action, bonus action to shove with shield. If not incapacitated, add shield AC bonus to Dex saves vs spell/harmful effect targeting only you. If succeed on Dex save for half damage, take no damage instead."
+  },
+  "skilled": {
+    "name": "Skilled",
+    "class": "Feat",
+    "desc": "Gain proficiency in 3 skills or tools of your choice.",
+    "details": "Gain proficiency in any combination of three skills or tools."
+  },
+  "skulker": {
+    "name": "Skulker",
+    "class": "Feat",
+    "desc": "+1 DEX. Hide when lightly obscured. Missing ranged attacks doesn't reveal position.",
+    "details": "Can attempt to hide when lightly obscured. When hidden and miss with ranged attack, doesn't reveal position. Dim light doesn't impose disadvantage on Perception."
+  },
+  "spell sniper": {
+    "name": "Spell Sniper",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Double spell attack range. Ignore half and 3/4 cover. Learn 1 cantrip.",
+    "details": "When you cast spell with attack roll, double range. Spell attacks ignore half and 3/4 cover. Learn one cantrip requiring attack roll (use feat's spellcasting ability)."
+  },
+  "tavern brawler": {
+    "name": "Tavern Brawler",
+    "class": "Feat",
+    "desc": "+1 STR or CON. Unarmed strikes use d4. Proficient with improvised weapons. Bonus grapple after unarmed/improvised hit.",
+    "details": "Proficient with improvised weapons. Unarmed strikes use d4. When you hit with unarmed strike or improvised weapon, bonus action to grapple target."
+  },
+  "tough": {
+    "name": "Tough",
+    "class": "Feat",
+    "desc": "Max HP increases by 2 per level (retroactive and ongoing).",
+    "details": "Max HP increases by 2 × your level when you gain this feat, and +2 whenever you gain a level."
+  },
+  "war caster": {
+    "name": "War Caster",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Advantage on Concentration. Cast somatic spells with weapon/shield. Cast spell as opportunity attack.",
+    "details": "Advantage on CON saves to maintain Concentration. Can perform somatic components with weapon/shield in hands. When creature provokes opportunity attack, cast spell at creature instead."
+  },
+  "weapon master": {
+    "name": "Weapon Master",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Gain proficiency with 4 weapons of your choice.",
+    "details": "Gain proficiency with four weapons of your choice."
+  },
+  "crusher": {
+    "name": "Crusher",
+    "class": "Feat",
+    "desc": "+1 STR or CON. Move target 5ft with bludgeoning hit. Crit gives advantage on attacks vs target.",
+    "details": "Once per turn, when you hit with bludgeoning damage, move target 5ft. When you crit with bludgeoning, attacks vs target have advantage until start of your next turn."
+  },
+  "piercer": {
+    "name": "Piercer",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Reroll one piercing damage die per turn. Extra die on crit.",
+    "details": "Once per turn, reroll one piercing damage die and use either result. When you crit with piercing damage, roll one additional damage die."
+  },
+  "slasher": {
+    "name": "Slasher",
+    "class": "Feat",
+    "desc": "+1 STR or DEX. Reduce target speed by 10ft with slashing hit. Crit gives disadvantage on attacks.",
+    "details": "Once per turn, when you hit with slashing damage, reduce target's speed by 10ft until start of your next turn. When you crit with slashing, target has disadvantage on attacks until start of your next turn."
+  },
+  "fey touched": {
+    "name": "Fey Touched",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Learn Misty Step and one 1st-level divination or enchantment spell.",
+    "details": "Learn Misty Step and one 1st-level divination or enchantment spell. Cast each once per long rest without slot. Can also cast using spell slots."
+  },
+  "shadow touched": {
+    "name": "Shadow Touched",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Learn Invisibility and one 1st-level necromancy or illusion spell.",
+    "details": "Learn Invisibility and one 1st-level necromancy or illusion spell. Cast each once per long rest without slot. Can also cast using spell slots."
+  },
+  "telekinetic": {
+    "name": "Telekinetic",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Learn Mage Hand (invisible). Bonus action shove 5ft with telekinesis.",
+    "details": "Learn Mage Hand cantrip (invisible when cast). Bonus action to push/pull creature within 30ft by 5ft (Str save, DC 8 + prof + ability mod)."
+  },
+  "telepathic": {
+    "name": "Telepathic",
+    "class": "Feat",
+    "desc": "+1 INT, WIS, or CHA. Speak telepathically to creature within 60ft. Detect Thoughts spell once per long rest.",
+    "details": "Can speak telepathically to willing creature within 60ft (must share language). Cast Detect Thoughts once per long rest without slot (can also use slots)."
+  },
+  "elven accuracy": {
+    "name": "Elven Accuracy",
+    "class": "Feat (Elf/Half-Elf)",
+    "desc": "+1 DEX, INT, WIS, or CHA. Reroll one die when you have advantage on DEX/INT/WIS/CHA attack.",
+    "details": "Whenever you have advantage on attack roll using DEX, INT, WIS, or CHA, reroll one of the dice once."
+  },
+  "squat nimbleness": {
+    "name": "Squat Nimbleness",
+    "class": "Feat (Dwarf/Small)",
+    "desc": "+1 STR or DEX. Speed +5ft. Proficiency or expertise in Acrobatics or Athletics.",
+    "details": "Speed increases by 5ft. Gain proficiency in Acrobatics or Athletics (if already proficient, gain expertise)."
+  },
+  "dwarven fortitude": {
+    "name": "Dwarven Fortitude",
+    "class": "Feat (Dwarf)",
+    "desc": "+1 CON. When you Dodge, spend Hit Die to heal.",
+    "details": "When you take Dodge action in combat, spend one Hit Die to heal: roll die, add CON modifier, regain HP equal to total (minimum 0)."
+  },
+  "second chance": {
+    "name": "Second Chance",
+    "class": "Feat (Halfling)",
+    "desc": "+1 DEX, CON, or CHA. Force attacker to reroll when hit. Once per combat.",
+    "details": "When creature you can see hits you with attack, use reaction to force reroll. Must use new roll. Can use once per combat."
+  },
+  "bountiful luck": {
+    "name": "Bountiful Luck",
+    "class": "Feat (Halfling)",
+    "desc": "When ally within 30ft rolls 1 on d20, use reaction to let them reroll.",
+    "details": "When ally you can see within 30ft rolls 1 on d20 for attack/check/save, use reaction to let them reroll (must use new roll)."
+  },
+  "dragon fear": {
+    "name": "Dragon Fear",
+    "class": "Feat (Dragonborn)",
+    "desc": "+1 STR, CON, or CHA. Replace breath weapon with frightening roar.",
+    "details": "Instead of breath weapon, force creatures within 30ft to make Wis save (DC 8 + prof + CHA) or be frightened for 1 minute. Repeat save at end of each turn."
+  },
+  "dragon hide": {
+    "name": "Dragon Hide",
+    "class": "Feat (Dragonborn)",
+    "desc": "+1 STR, CON, or CHA. AC = 13 + DEX when unarmored. Retractable claws (1d4 + STR).",
+    "details": "When not wearing armor, AC = 13 + DEX modifier. Grow retractable claws (1d4 + STR slashing unarmed strikes)."
+  },
+  "fade away": {
+    "name": "Fade Away",
+    "class": "Feat (Gnome)",
+    "desc": "+1 DEX or INT. Turn invisible until end of next turn when take damage. Once per short rest.",
+    "details": "When you take damage, use reaction to become invisible until end of your next turn or until you attack/cast/make damage roll. Once per short rest."
+  },
+  "infernal constitution": {
+    "name": "Infernal Constitution",
+    "class": "Feat (Tiefling)",
+    "desc": "+1 CON. Resistance to cold and poison. Advantage on saves vs poison.",
+    "details": "Resistance to cold and poison damage. Advantage on saves against being poisoned."
+  },
+  "orcish fury": {
+    "name": "Orcish Fury",
+    "class": "Feat (Half-Orc)",
+    "desc": "+1 STR or CON. Add extra weapon damage die once per short rest. Move after dropping to 0 HP.",
+    "details": "When you hit with melee weapon attack, add one extra weapon damage die (once per short rest). When reduced to 0 HP but not killed, drop to 1 HP instead (once per long rest)."
+  },
+  "prodigy": {
+    "name": "Prodigy",
+    "class": "Feat (Human/Half-Elf/Half-Orc)",
+    "desc": "Gain skill proficiency, expertise in one skill, tool proficiency, and language.",
+    "details": "Gain one skill proficiency, one tool proficiency, fluency in one language, and expertise in one skill you're proficient in."
+  },
+  "fighting initiate": {
+    "name": "Fighting Initiate",
+    "class": "Feat",
+    "desc": "Learn one Fighting Style from fighter class.",
+    "details": "Choose one Fighting Style option from fighter class. Can't take same style twice."
+  },
+  "gunner": {
+    "name": "Gunner",
+    "class": "Feat",
+    "desc": "+1 DEX. Firearm proficiency. Ignore loading. No disadvantage within 5ft with ranged attacks.",
+    "details": "Proficiency with firearms. Ignore loading property. No disadvantage on ranged attack rolls from being within 5ft of hostile creature."
+  },
+  "skill expert": {
+    "name": "Skill Expert",
+    "class": "Feat",
+    "desc": "+1 to any ability. Gain proficiency in one skill. Gain expertise in one skill.",
+    "details": "+1 to one ability score. Gain proficiency in one skill. Choose one skill proficient in: gain expertise (double proficiency bonus)."
+  },
+  "chef": {
+    "name": "Chef",
+    "class": "Feat",
+    "desc": "+1 CON or WIS. Cook's utensils proficiency. Cook special food for temp HP.",
+    "details": "Proficiency with cook's utensils. As part of short rest, cook for companions: gain prof bonus + 1 temp HP. Prepare treats (prof bonus per long rest): eating treat restores 1d8 HP."
+  },
+  "poisoner": {
+    "name": "Poisoner",
+    "class": "Feat",
+    "desc": "+1 DEX or INT. Poisoner's kit proficiency. Ignore poison resistance. Bonus action to apply poison.",
+    "details": "Proficiency with poisoner's kit. Ignore resistance to poison damage. Can coat weapon as bonus action. Can create potent poison: 2d8 poison damage, DC 14 CON save (50gp, 1 hour)."
+  }
+}
